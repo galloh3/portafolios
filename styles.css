@@ -1,0 +1,59 @@
+body {
+    background-color: rgb(17, 85, 22);
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.calculo {
+    background-color: rgb(68, 165, 68);
+    padding: 50px;
+    width: 60%;
+    margin: 50px auto; 
+    border-radius: 5px;
+    border: 5px solid rgb(41, 39, 39);
+}
+
+
+.ingrese {
+    border-radius: 5px;
+    border: none;
+    padding: 20px;
+    font-size: 17px;
+    margin: 10px 0; 
+}
+
+.botonc {
+  font-size: 1.5rem;
+  color: #fafafa;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid #fafafa;
+  background: #252525;
+  box-shadow: 3px 3px #fafafa;
+  cursor: pointer;
+  margin: 20px 0;
+}
+
+.botonc:hover {
+  box-shadow: none;
+  transform: translate(3px, 3px);
+}
+
+.dato{
+    color: white;
+    font-size: 30px;
+}
+
+.forma{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(37, 99, 128);
+    padding: 10px;
+    color: white;
+    width: 80%;
+    margin: 50px auto;
+    border-radius: 10px;
+    border: 5px solid white;
+    line-height: normal;
+}

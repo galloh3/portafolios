@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{%block title%} Juan Gallo {%endblock%}
+{% block content %}
+
+<div>
+    <form action="/proyectos" method="post">
+        <h2 class="subir_proyectos">Subir Proyectos</h2>
+        <div class="contenedor_campo">
+            <label for="nombre">Nombre del Proyecto:</label>
+            <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="contenedor_campo">
+            <label for="descripcion">Descripción:</label>
+            <textarea id="descripcion" name="descripcion" required></textarea>
+        </div>
+        <div class="contenedor_campo">
+            <label for="svg">SVG (Icono):</label>
+            <input type="text" id="svg" name="svg" required>
+            <input type="submit" value="Subir Proyecto">
+    </form>
+</div>
+
+
+
+
+{% endblock %}

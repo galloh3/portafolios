@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{%block title%} Panel de admin {%endblock%}
+{%block content %}
+
+<body>
+  
+  {% for h in r %}
+  <div class="contenedor_contacto">
+    <div class="contenedor_formulario">
+      <form action="{{ url_for('acercayo') }}" method="POST">
+        <input type="hidden" name="id" value="{{ h.id }}">
+        <legend class="contactame">Actualiza tu información</legend>
+        <div class="contenedor_campo">
+          <label for="name">Rol actual:</label>
+          <input type="text" id="name" name="rol" value="{{ h.rol }}" required>
+        </div>
+        <div class="contenedor_campo">
+          <label for="phone">Descripcion:</label>
+          <textarea id="phone" name="descripcion" required>{{ h.descripcion }}</textarea>
+        </div>
+        <div class="contenedor_campo">
+          <label for="message">Perfil profesional:</label>
+          <textarea name="perfil" id="message">{{ h.perfil_profesional }}</textarea>
+        </div>
+
+        <div>
+          <label for="experiencia_laboral">Experiencia laboral:</label>
+          <textarea id="experiencia_laboral" name="experiencia" required>{{ h.experiencia_laboral }}</textarea>
+        </div>
+        <button type="submit">Subir</button>
+      </form>
+    </div>
+  </div>
+  {% else %}
+  <h2>No hay datos disponibles.</h2>
+  {% endfor %}
+
+</body>
+
+{% endblock %}

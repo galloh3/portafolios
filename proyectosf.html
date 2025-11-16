@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{%block title%} Panel de admin {%endblock%}
+{%block content %}
+<body>
+    <div class="contenedor_contacto">
+    <div class="contenedor_formulario">
+      <form action="procesar_proyectos" method="POST">
+        <legend class="contactame">Sube un nuevo proyecto</legend>
+          <div class="contenedor_campo">
+            <label for="name">Nombre del proyecto:</label>
+            <input type="text"  id="name"  name="nombre" required>  
+          </div>
+          <div  class="contenedor_campo">
+            <label for="phone">Descripcion:</label>
+            <textarea id="phone" name="descripcion" required></textarea>
+          </div>
+          <div class="contenedor_campo">
+            <label for="message">Icono</label>
+            <input name="icono" id="message"></textarea>
+          </div>
+          <button type="submit">Subir</button>
+      </form>
+    </div>
+  </div>
+  
+</body>
+
+{%endblock%}

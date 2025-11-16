@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %} Inicio de sesión {% endblock %}
+{% block content %}
+
+<section class="login-container">
+  <h1 class="titulo">Inicia sesión</h1>
+
+  <form action="admin" method="POST" class="login-form">
+    <div class="campo">
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Ingresa tu usuario" required>
+    </div>
+
+    <div class="campo">
+      <label for="contraseña">Contraseña</label>
+      <input type="password" id="contraseña" name="contraseña" placeholder="ingresa tu contraseña" required>
+    </div>
+
+    <button type="submit" class="btn-login">Iniciar sesión</button>
+  </form>
+</section>
+
+{% endblock %}

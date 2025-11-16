@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{%block title%} Acerca de mi - Juan Gallo {%endblock%}
+{%block content %}
+
+
+  <div class="perfil">
+    <div class="perfil_img">
+      <img src="/static/img/Captura de pantalla 2025-08-03 174541.png" alt="Yo">
+    </div>
+  {%for acerca in acercad%}
+    <div class="perfil_contenido">
+      <h1>Juan Gallo </h1>
+      <div class="CENTRAR">
+        <p class="contexto"> {{acerca.rol}}
+      </div>
+
+        <div>
+          <a href="https://api.whatsapp.com/send?phone=573188507512&amp;text=desde mi portafolio " target="_blank"
+            class="contacto">
+            <button class="btn_contactar">Contactar</button>
+          </a>
+        </div>
+    </div>
+
+  <main class="contenedor_acerca">
+    <section>
+      <h2>Perfil profesional</h2>
+      <p>
+        {{acerca.perfil_profecional}}
+      </p>
+    </section>
+    <section>
+      <h2>Experiencial laboral</h2>
+      <p class="explab">
+        {{acerca.perfil_laboral}}
+      </p>
+    </section>
+    {%endfor%}
+  </main>
+
+{% endblock %}

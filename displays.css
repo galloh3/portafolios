@@ -1,0 +1,61 @@
+.navegacion_principal{
+    display: flex;
+    flex-direction: row; /* los elementeos se distribuyen en una fila*/
+    justify-content: space-between;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    &:hover{
+        color: bisque;
+        transform: scale(1.2);
+        transition-duration: 0.5;
+    }
+}
+
+.flex_container{
+    background-color: black;
+    padding: 10px;
+}
+
+.contenedor_imagenes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    padding: 30px;
+    border: double red 4px;
+}
+
+
+
+.centrar{
+   display: flex;
+   justify-content: center;
+   height: 300px;
+   object-fit: cover;
+
+   &:hover{
+    transform: scale(1.1);
+    transition: transform 0.3 ease, box_shadow 0.3 ease;
+}
+}
+
+body{
+    margin: 0;
+}
+
+.contenedor_contacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    background-color: brown;
+}

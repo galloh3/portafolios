@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{%block title%} proyectos - Juan Gallo {%endblock%}
+{%block content %}
+
+  <div class="olo">
+    <h1 class="central">Mis proyectos</h1>
+  </div>
+  <div class="forma">
+    {% for proyecto in proyectos %}
+    <section class="cualidad">
+
+      <h2>{{proyecto.nombre}}</h2>
+      <div class="cajas">
+        <div class="icono">
+          {{proyecto.icono|safe}}
+        </div>
+
+        <div class="contenido">
+          {{proyecto.descripcion}}
+        </div>
+      </div>
+    </section>
+    {%endfor%}
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
+
+{% endblock %}

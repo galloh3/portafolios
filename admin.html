@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{%block title%} Panel de admin {%endblock%}
+{%block content %}
+<body>
+    <h1 class="titulo" id="panel-admin"> Panel de admin</h1>
+    <div class="forma" >
+        <div id="bienv">
+        <h2>Bienvenido al panel de administración</h2>
+        </div>
+        <div>
+        <p>Aquí puedes gestionar los contenidos de tu portafolio.</p>
+        </div>
+        <div class="opciones">
+        <ul>
+            <div  class="opciones">
+            <li><a href="{{ url_for('habilidadesf') }}" class="opcion">Gestionar Habilidades</a></li>
+            <li><a href="{{ url_for('proyectosf') }}" class="opcion">Gestionar Proyectos</a></li>
+            <li><a href="{{ url_for('acercademif') }}" class="opcion">Gestionar Acerca de mi</a></li>
+            </div>
+            </div>
+        </ul>
+        </div>
+    </div>
+</body>
+</html>
+
+{%endblock%}
